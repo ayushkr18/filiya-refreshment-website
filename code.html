@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2d3133",
+                        "on-background": "#191c1e",
+                        "on-tertiary-container": "#4c3d00",
+                        "on-primary-fixed": "#001e2c",
+                        "on-primary-fixed-variant": "#004d68",
+                        "surface-container": "#eceef0",
+                        "on-secondary-container": "#642f00",
+                        "surface-container-low": "#f2f4f6",
+                        "on-secondary-fixed": "#311300",
+                        "secondary-fixed": "#ffdcc6",
+                        "tertiary-fixed-dim": "#ecc200",
+                        "primary": "#006689",
+                        "surface-bright": "#f7f9fb",
+                        "on-surface": "#191c1e",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#00445d",
+                        "on-tertiary-fixed": "#231b00",
+                        "secondary-container": "#ff8928",
+                        "tertiary": "#725c00",
+                        "surface": "#f7f9fb",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffe07c",
+                        "inverse-primary": "#78d1ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#cba700",
+                        "surface-dim": "#d8dadc",
+                        "outline": "#6e787f",
+                        "background": "#f7f9fb",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#723600",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#78d1ff",
+                        "secondary": "#964900",
+                        "on-surface-variant": "#3e484e",
+                        "surface-tint": "#006689",
+                        "outline-variant": "#bec8cf",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#4cb5e6",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#c2e8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e0e3e5",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-container-high": "#e6e8ea",
+                        "on-tertiary-fixed-variant": "#564500",
+                        "surface-variant": "#e0e3e5",
+                        "secondary-fixed-dim": "#ffb786"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "1.5rem",
+                        "unit": "4px",
+                        "sm": "1rem",
+                        "margin-desktop": "5rem",
+                        "gutter": "1.5rem",
+                        "lg": "2.5rem",
+                        "xs": "0.5rem",
+                        "margin-mobile": "1rem",
+                        "xl": "4rem"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Sora"],
+                        "headline-md": ["Sora"],
+                        "caption": ["Manrope"],
+                        "display-lg-mobile": ["Sora"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-sm": ["Sora"],
+                        "label-bold": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #f7f9fb;
+        }
+        h1, h2, h3 {
+            font-family: 'Sora', sans-serif;
+        }
+        .frosted-glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="text-on-surface">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-[#f8fafb] group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Shared TopNavBar Inclusion -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-outline-variant px-10 py-3 bg-surface-container-lowest sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-on-surface text-lg font-bold leading-tight tracking-[-0.015em]">Filiya</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-on-surface text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Shop</a>
+<a class="text-on-surface text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">About</a>
+<a class="text-on-surface text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Recipes</a>
+<a class="text-on-surface text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-surface-container-high text-on-surface gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-4 hover:bg-primary-container hover:text-on-primary-container transition-all">
+<div class="text-on-surface" data-icon="shopping_cart" data-size="20px" data-weight="regular">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<span class="hidden sm:inline">Cart</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 bg-surface-container-high text-on-surface gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-primary-container transition-all">
+<div class="text-on-surface" data-icon="person" data-size="20px" data-weight="regular">
+<span class="material-symbols-outlined">person</span>
+</div>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative bg-surface flex flex-col md:flex-row items-center justify-between px-6 md:px-20 py-16 md:py-24 gap-12 overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-primary/5 rounded-l-full -z-10 blur-3xl"></div>
+<div class="flex flex-col gap-8 max-w-xl text-left z-10">
+<div class="flex flex-col gap-4">
+<h1 class="text-on-surface text-display-lg-mobile md:text-display-lg">
+                                Sparkling Bliss in <span class="text-primary">Every Sip.</span>
+</h1>
+<p class="text-on-surface-variant text-body-lg">
+                                Experience the vibrant fusion of sun-ripened oranges and zesty lemons. Crafted for the moments that need a splash of vitality.
+                            </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-secondary-container text-on-secondary-container text-body-md font-bold hover:scale-105 transition-transform shadow-lg shadow-secondary/20">
+                                Shop Now
+                            </button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 border-2 border-primary text-primary text-body-md font-bold hover:bg-primary/5 transition-all">
+                                Discover Flavors
+                            </button>
+</div>
+</div>
+<div class="relative w-full md:w-1/2 flex justify-center">
+<div class="relative w-full aspect-square max-w-lg rounded-3xl overflow-hidden shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500 border-8 border-white">
+<img class="w-full h-full object-cover" data-alt="A premium close-up shot of a chilled glass bottle of sparkling citrus juice with condensation droplets, set against a bright, minimalist background with scattered fresh orange and lemon slices. The lighting is high-key and summery, emphasizing the effervescent bubbles inside the glass and the vibrant orange-yellow palette. The overall mood is incredibly refreshing, clean, and high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMaKzB-jmVqSnmIrngQ4OC_yggDrCQ6Scx4VroSgrMSwYqxoqfRP91jNDNvB_cSLbVnwDNEB0R-3bq6mads6WEtBDKjUmUTh67JI_pptDtoMjcFdBOHDxuVnNLb6K5ENLjfZyqBYfHB_jus_Y2-2-6C75qsAWxf-CSDdLLxAFRcfJtd33x89sKrJHtILBZL8xw31KkLG07KghREVqFCZ-UuKoiidxZ6lyoF7N1V3wwO8z_3798Fs8aJ_sWuPEbSSyTNaqHcaysTQ8"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden lg:block">
+<p class="text-primary font-bold text-headline-sm">100%</p>
+<p class="text-on-surface-variant text-caption">Natural Squeeze</p>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="px-6 md:px-20 py-24 bg-white">
+<div class="max-w-4xl mx-auto text-center mb-16">
+<h2 class="text-headline-md md:text-display-lg-mobile mb-6">Why Filiya?</h2>
+<p class="text-on-surface-variant text-body-lg">Pure refreshment crafted with nature's finest ingredients and a commitment to your wellness.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<div class="flex flex-col items-center text-center p-8 rounded-3xl bg-surface-container-low border border-outline-variant hover:border-primary transition-all group">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-4xl" data-icon="eco">eco</span>
+</div>
+<h3 class="text-headline-sm mb-3">Natural Ingredients</h3>
+<p class="text-on-surface-variant text-body-md">Sun-ripened citrus fruits handpicked for quality and cold-pressed to preserve nutrition.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-3xl bg-surface-container-low border border-outline-variant hover:border-secondary transition-all group">
+<div class="w-16 h-16 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-4xl" data-icon="energy_savings_leaf">energy_savings_leaf</span>
+</div>
+<h3 class="text-headline-sm mb-3">Zero Calories</h3>
+<p class="text-on-surface-variant text-body-md">Enjoy the full, robust flavor of real fruit without any added sugars or guilt.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-3xl bg-surface-container-low border border-outline-variant hover:border-tertiary transition-all group">
+<div class="w-16 h-16 rounded-2xl bg-tertiary/10 flex items-center justify-center text-tertiary mb-6 group-hover:bg-tertiary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-4xl" data-icon="air">air</span>
+</div>
+<h3 class="text-headline-sm mb-3">Sparkling Freshness</h3>
+<p class="text-on-surface-variant text-body-md">Our signature micro-bubble carbonation stays lively until the very last sip.</p>
+</div>
+</div>
+</section>
+<!-- Lifestyle Section -->
+<section class="px-6 md:px-20 py-24 bg-surface-container-highest overflow-hidden relative">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+<div class="w-full lg:w-1/2 grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<div class="rounded-3xl overflow-hidden aspect-[4/5]">
+<img class="w-full h-full object-cover" data-alt="A group of diverse, smiling friends laughing together at a vibrant outdoor rooftop summer party. They are holding chilled glass bottles of Filiya refreshment, with the setting sun creating a warm, golden hour glow and lens flare. The scene is energetic and high-spirited, featuring modern summer fashion and a background of city skyline during twilight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlpiFvx_BQR1GrKQ59M9E_jyPk90-2LELs1tUohpeCK5dcIK_uCN23ovR8eEQx2Y-8s2UgxhWOZaUlFJib8FdUfO_vVZA6DELBvbhx35VKQP0_isZ-Io_oKK0GWeggJBYNhYw_eLxFd3tpw7BuEFKJ00jNFDqscp9XuHLaA-h1po_hytC34aPlsgrPwf_g9CgEHCoznzk3Y-ZLUvU056pd6CLeom9BvkgG4gTDd42LfNc-n5_CytWO5Vj1mu5k0XkVaMM1hjfBVVY"/>
+</div>
+<div class="rounded-3xl overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="Close up of a refreshing drink being poured into a tall glass filled with ice and fresh mint leaves. The scene is set on a bright poolside table with vibrant turquoise water in the background. The lighting is crisp, midday sun, creating sharp, clean shadows and highlighting the effervescence and clarity of the beverage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGPwC-3jB6qua3EiDsxHBkmFE3FGLFLF_2_do3_k4FsgxJhzYiG9bj46Bd9KqfuQtubOv0XN-jFFE7X8Q6SzJcMhYRVuFRbqfFO3qbOXk8mjwBJJ3urymtNuKtQVG6oNAWwHghCEFlPdAwyksYozzd37uowZu0SdNcwlXbMJzySYNS6gDGEgk31APxK92SyH8p5G3F3xfPeiDD2lSiWPgP8iio9qilqYpypoHe5z3tRuZdiP2oCwfQhXeqnbewWSsgCOYY71h9X6s"/>
+</div>
+</div>
+<div class="space-y-4">
+<div class="rounded-3xl overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="A lifestyle shot of a young woman lounging on a bright yellow inflatable in a swimming pool, holding a cold can of Filiya. She is wearing stylish sunglasses and a white swimsuit. The water is a brilliant azure blue, and the overall color palette is a high-contrast mix of primary blue, secondary orange, and white, evoking a perfect summer day." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHUmHzF-WlWzrkV-tjW8DYigtb-1d_sQ7rxO-Dk4FCc6igjZykI-7rYoFPJNcJ4KUM6XS0jgEGTdZWNL67OMpzyguNkX0X5z9lEVZ0Zc4X3Co81WQ9z8N9LqXYpAnpd3qUKnJ1-zoxKWgSzXdvjOSVgfYNRAFlR_uvhsppU7SO82Gj7eJ9m-AKhss-0ZqfkhUiiVH_fv1fssJhXt4Jizp7I6sLHv-deBXq0dsrAKQ8PmKb6A-XtFPOvpB06SIKqz8pR6ECCoStaqA"/>
+</div>
+<div class="rounded-3xl overflow-hidden aspect-[4/5]">
+<img class="w-full h-full object-cover" data-alt="A festive table spread at an outdoor garden party with various bowls of fresh citrus fruits, artisanal breads, and ice-filled buckets containing Filiya bottles. Soft, dappled sunlight filters through overhead trees, creating a serene and premium rustic atmosphere. The color scheme is light, airy, and grounded in natural citrus tones and soft blues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5PT6Wxr0NNyBDngCPAX2_ZRYAh61bzYjXpPwicxh49Djcg9j4TQNDLVuV9VYKh2noLPY-8yBzyKeriiCHez_u28rcPNkr73L0b8cHXmxhsp8W250rPtIKjf-JwdjuoDKND8Xqw1M5RChWiNjOeDRYjyxLdM2KI-5WsZJ84k9jIzhp13ajl4h-TEMTeeIYjp4_M0NJ236s4AA1nJxoTxvFVP-Xq-Y93G5RP_Nf3XvQR4hyd2Q-Fd4HigWuOaUDAjJOHKlc8WldJ54"/>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 space-y-8">
+<h2 class="text-display-lg-mobile md:text-headline-md lg:text-display-lg text-on-surface">The Filiya <br/><span class="text-primary">Lifestyle</span></h2>
+<p class="text-body-lg text-on-surface-variant">Whether it's a rooftop sunset, a poolside lounge, or a backyard gathering, Filiya is the perfect companion for your most vibrant memories. We don't just make drinks; we bottle the spirit of summer.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 text-label-bold">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+                                    Curated for Celebration
+                                </li>
+<li class="flex items-center gap-4 text-label-bold">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+                                    Effortlessly Refreshing
+                                </li>
+<li class="flex items-center gap-4 text-label-bold">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+                                    Sustainability Focused
+                                </li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Reviews Section (Slider-like layout) -->
+<section class="px-6 md:px-20 py-24 bg-white overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-headline-md mb-2">Loved by Refreshment Seekers</h2>
+<p class="text-on-surface-variant">See what our community is saying about their Filiya experience.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-6 overflow-x-auto pb-8 snap-x no-scrollbar">
+<div class="min-w-[320px] md:min-w-[400px] snap-start p-8 rounded-3xl bg-surface-container-low border border-outline-variant flex flex-col gap-6">
+<div class="flex gap-1 text-tertiary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface italic">"The most refreshing drink I've ever had. It's not too sweet, just the right amount of citrus tang. Perfect for my post-workout cool down!"</p>
+<div class="flex items-center gap-4 mt-auto">
+<div class="w-12 h-12 rounded-full bg-primary/20 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young professional woman smiling warmly. She is wearing a modern blue linen shirt, standing against a clean, softly blurred urban background. The image is bright and professional, emphasizing a healthy and energetic lifestyle consistent with the Filiya brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeafBEz-bZ5dpL3JUqumOHlOHC9RXvca_YzkH7nR8zXcTSRQFiea9M74Q-YTQj4X-13rrCw0kc57e7NNh-jlr7Rb4ASCgUGsqvW_hs8ODoyxe2By19TYfhvY_T_W-RcRSEDqRLl8MtvgEBEB-MmactC3f_fl2VTWVTNR7kjBOJKVlHoFuYlBpBtLuoZ44eYp2nXXFoFlG8Ye5AaNUtS1BZOIqLMfuy7fb2ZU08nMNSoagq4NxUcGEsgNiVYTaymQ-tE1LsnBS_-bk"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Sarah J.</p>
+<p class="text-caption text-on-surface-variant">Wellness Enthusiast</p>
+</div>
+</div>
+</div>
+<div class="min-w-[320px] md:min-w-[400px] snap-start p-8 rounded-3xl bg-primary-container/10 border border-primary/20 flex flex-col gap-6">
+<div class="flex gap-1 text-tertiary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface italic">"Filiya was the star of our garden party. Everyone loved the crisp bubbles and the natural orange flavor. Can't wait to try the lemon lime!"</p>
+<div class="flex items-center gap-4 mt-auto">
+<div class="w-12 h-12 rounded-full bg-secondary/20 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Headshot of a friendly, energetic young man laughing. He has a clean-cut appearance and is wearing a casual summer t-shirt. The background is a brightly lit outdoor garden, echoing the themes of vitality and social refreshment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyepbNlRvcZpHAOqWWNT5thZvyMy8I3F3gU3U_ikWSIGVRzqEQrI4CgrvORT-jD2kcwlq0Ozs3RTgIDiuPBQn3Os4ZnDR25fbzBJM2frGhPOdTffcMGgYnqejANDJW2WCSbe8DpoxqEZT1Yxr9uihZzV2JRgIZ48pTZhNPVx_VUaqHhBeYm63cB5iJU9aljrjyZasaeSLiOgkhTQjqO0Wq7KDkZkzt3KwdFIThaO_RnZhH17nrwgFs4bbYvciRzpggkHlB2IXwov4"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Marcus T.</p>
+<p class="text-caption text-on-surface-variant">Host Extraordinaire</p>
+</div>
+</div>
+</div>
+<div class="min-w-[320px] md:min-w-[400px] snap-start p-8 rounded-3xl bg-surface-container-low border border-outline-variant flex flex-col gap-6">
+<div class="flex gap-1 text-tertiary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface italic">"Finally, a sparkling drink that doesn't taste artificial. The quality of the ingredients really shines through. A staple in my fridge now."</p>
+<div class="flex items-center gap-4 mt-auto">
+<div class="w-12 h-12 rounded-full bg-tertiary/20 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young woman with a joyful, natural expression. She is in a sun-drenched outdoor setting, with soft focus greenery in the distance. Her style is minimalist and clean, reflecting the 'clean-label' aesthetic of the Filiya brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJYRmO-Iu3NsAel27_HKl8WCpe2ntYtR3M4RcYlbAnK3wiRUyHfB2SKZU8nIbNylB-zfdQg2hqSSqXpvbntG1ZAffLGM_144mWMAOaIkAP5lo9mb0jTTUOGO_mUVhsvqjo1v2T5Zu7UNpjcxPrLx3Owfz7cdYxYpaTGnoQP8ip60wPFgFx8Wi18NpA9uaYPDEkUXkx8HLfNV9cJzYIjMaycpvHEuSxVFC12C2OPNIYAlkDn9QDYqeoHt3H4-pJ4Rf4Ix76XThkauU"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Elena R.</p>
+<p class="text-caption text-on-surface-variant">Food Critic</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="bg-inverse-surface text-inverse-on-surface px-6 md:px-20 py-16">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary-container">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</svg>
+</div>
+<span class="text-headline-sm tracking-tight font-bold">Filiya</span>
+</div>
+<p class="text-outline-variant text-body-md">Sustainably sourced, naturally crafted, and bubbly by nature. Join our journey to a more refreshed world.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline flex items-center justify-center hover:bg-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="public">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline flex items-center justify-center hover:bg-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="photo_camera">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline flex items-center justify-center hover:bg-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="play_circle">play_circle</span>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<p class="font-bold text-lg">Shop</p>
+<ul class="space-y-4 text-outline-variant">
+<li><a class="hover:text-primary-container transition-colors" href="#">Best Sellers</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Flavors</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Gift Sets</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Subscriptions</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<p class="font-bold text-lg">Company</p>
+<ul class="space-y-4 text-outline-variant">
+<li><a class="hover:text-primary-container transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Sustainability</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Press</a></li>
+<li><a class="hover:text-primary-container transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<p class="font-bold text-lg">Stay Sparkling</p>
+<p class="text-outline-variant text-body-md">Get exclusive offers and recipes delivered to your inbox.</p>
+<div class="flex gap-2">
+<input class="bg-on-surface-variant/20 border-none rounded-full px-6 py-3 text-white placeholder:text-outline-variant focus:ring-2 focus:ring-primary w-full" placeholder="Email address" type="email"/>
+<button class="bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline flex flex-col md:flex-row justify-between gap-6 text-outline-variant text-caption">
+<p>© 2024 Filiya Refreshments. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-white transition-colors" href="#">Refund Policy</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
